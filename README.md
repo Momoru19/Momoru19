@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  network dark                         |
-  |   updated :  2026-12-06 01:58                     |
-  |   origin  :  somewhere between packets            |
+  |   status  :  morning recon                        |
+  |   updated :  2026-12-06 09:57                     |
+  |   origin  :  coordinates: [REDACTED]              |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,11 +20,11 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[01:58:28] EXEC  module trace.go loaded
-[01:58:28] SCAN  9.40.238.28 found
-[01:58:28] INIT  process 4822 attached
-[01:58:28] WARN  signal noise +12dB
-[01:58:28] INFO  uptime 151h 18m
+[09:57:47] SCAN  61.167.75.214 found
+[09:57:47] INIT  process 2235 attached
+[09:57:47] WARN  anomaly detected
+[09:57:47] INFO  uptime 236h 49m
+[09:57:47] EXEC  module recon.sh loaded
 ```
 
 ---
@@ -41,11 +41,11 @@ $ tail -f /var/log/momoru.log
  SKILL MATRIX
  -----------------------------------------------
   social engineering     ████████░░  87%
-  network recon          ████████░░  82%
-  staying invisible      ████████░░  80%
-  trust no one           █████████░  90%
-  python                 ████████░░  83%
-  existential dread      █████████░  97%
+  network recon          ████████░░  81%
+  staying invisible      ████████░░  82%
+  trust no one           ████████░░  86%
+  python                 ███████░░░  75%
+  existential dread      █████████░  98%
 ```
 
 ---
@@ -56,7 +56,7 @@ operator:
   role      : unknown
   clearance : CLASSIFIED
   os        : does not matter, i own it
-  mood      : ▓▓▓░░░░░░░ suspicious
+  mood      : ▓▓▓▓▓░░░░░ paranoid
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-06 01:58 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-06 09:57 · auto-updated every 30 min</sub>
