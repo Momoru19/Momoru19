@@ -7,8 +7,8 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  ghost mode: ON                       |
-  |   updated :  2026-12-07 00:48                     |
+  |   status  :  signal weak                          |
+  |   updated :  2026-12-07 09:14                     |
   |   origin  :  behind seven proxies                 |
   |                                                      |
   +------------------------------------------------------+
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[00:48:48] INFO  uptime 395h 0m
-[00:48:48] WARN  signal noise +12dB
-[00:48:48] INIT  process 2628 attached
-[00:48:48] SCAN  19.237.194.113 found
-[00:48:48] EXEC  module trace.go loaded
+[09:14:48] INIT  process 8227 attached
+[09:14:48] SCAN  42.19.155.213 found
+[09:14:48] EXEC  module nullify.c loaded
+[09:14:48] WARN  unknown handshake
+[09:14:48] INFO  uptime 711h 13m
 ```
 
 ---
 
 <div align="center">
 
-> "Is any of it real?"
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     █████████░  97%
-  network recon          █████████░  94%
+  social engineering     ██████░░░░  68%
+  network recon          ████████░░  86%
   staying invisible      ████████░░  89%
-  trust no one           ████████░░  86%
-  python                 █████████░  99%
-  existential dread      █████████░  91%
+  trust no one           ████████░░  87%
+  python                 ████████░░  88%
+  existential dread      █████████░  92%
 ```
 
 ---
@@ -56,7 +56,7 @@ operator:
   role      : unknown
   clearance : CLASSIFIED
   os        : does not matter, i own it
-  mood      : ▓▓▓▓▓▓▓░░░ focused
+  mood      : ▓░░░░░░░░░ distracted
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-07 00:48 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-07 09:14 · auto-updated every 30 min</sub>
