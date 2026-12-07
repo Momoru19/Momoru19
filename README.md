@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  evening crawl                        |
-  |   updated :  2026-12-06 18:32                     |
-  |   origin  :  node 127.0.0.1 loopback              |
+  |   status  :  ghost mode: ON                       |
+  |   updated :  2026-12-07 00:48                     |
+  |   origin  :  behind seven proxies                 |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[18:32:29] WARN  anomaly detected
-[18:32:29] INIT  process 4943 attached
-[18:32:29] INFO  uptime 514h 12m
-[18:32:29] SCAN  38.200.250.34 found
-[18:32:29] EXEC  module recon.sh loaded
+[00:48:48] INFO  uptime 395h 0m
+[00:48:48] WARN  signal noise +12dB
+[00:48:48] INIT  process 2628 attached
+[00:48:48] SCAN  19.237.194.113 found
+[00:48:48] EXEC  module trace.go loaded
 ```
 
 ---
 
 <div align="center">
 
-> "I am not the good guy."
+> "Is any of it real?"
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     █████████░  98%
-  network recon          ███████░░░  71%
-  staying invisible      ████████░░  85%
-  trust no one           █████████░  93%
-  python                 ████████░░  82%
-  existential dread      █████████░  97%
+  social engineering     █████████░  97%
+  network recon          █████████░  94%
+  staying invisible      ████████░░  89%
+  trust no one           ████████░░  86%
+  python                 █████████░  99%
+  existential dread      █████████░  91%
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-06 18:32 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-07 00:48 · auto-updated every 30 min</sub>
