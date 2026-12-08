@@ -7,8 +7,8 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  evening crawl                        |
-  |   updated :  2026-12-07 23:05                     |
+  |   status  :  system warming up                    |
+  |   updated :  2026-12-08 08:22                     |
   |   origin  :  /dev/null                            |
   |                                                      |
   +------------------------------------------------------+
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[23:05:31] WARN  signal noise +12dB
-[23:05:31] INFO  uptime 481h 41m
-[23:05:31] SCAN  235.75.184.188 found
-[23:05:31] EXEC  module nullify.c loaded
-[23:05:31] INIT  process 4582 attached
+[08:22:20] WARN  packet loss 0.3%
+[08:22:20] INIT  process 2252 attached
+[08:22:20] SCAN  209.177.33.116 found
+[08:22:20] EXEC  module nullify.c loaded
+[08:22:20] INFO  uptime 6h 59m
 ```
 
 ---
 
 <div align="center">
 
-> "Hello, friend."
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -41,11 +41,11 @@ $ tail -f /var/log/momoru.log
  SKILL MATRIX
  -----------------------------------------------
   social engineering     ████████░░  81%
-  network recon          ███████░░░  77%
-  staying invisible      █████████░  92%
-  trust no one           ████████░░  85%
-  python                 █████████░  93%
-  existential dread      █████████░  99%
+  network recon          ████████░░  84%
+  staying invisible      █████████░  91%
+  trust no one           █████████░  97%
+  python                 ████████░░  85%
+  existential dread      █████████░  96%
 ```
 
 ---
@@ -56,7 +56,7 @@ operator:
   role      : unknown
   clearance : CLASSIFIED
   os        : does not matter, i own it
-  mood      : ▓▓▓▓▓▓▓░░░ focused
+  mood      : ▓▓▓▓▓░░░░░ paranoid
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-07 23:05 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-08 08:22 · auto-updated every 30 min</sub>
