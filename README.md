@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  evening crawl                        |
-  |   updated :  2026-12-09 19:12                     |
-  |   origin  :  coordinates: [REDACTED]              |
+  |   status  :  system warming up                    |
+  |   updated :  2026-12-10 08:25                     |
+  |   origin  :  behind seven proxies                 |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[19:12:11] WARN  anomaly detected
-[19:12:11] INFO  uptime 196h 21m
-[19:12:11] INIT  process 7969 attached
-[19:12:11] EXEC  module trace.go loaded
-[19:12:11] SCAN  135.132.234.70 found
+[08:25:23] INIT  process 6811 attached
+[08:25:23] EXEC  module recon.sh loaded
+[08:25:23] WARN  anomaly detected
+[08:25:23] SCAN  106.142.152.128 found
+[08:25:23] INFO  uptime 704h 36m
 ```
 
 ---
 
 <div align="center">
 
-> "Control is an illusion."
+> "People do not see what they choose not to see."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ████████░░  89%
-  network recon          █████████░  95%
-  staying invisible      █████████░  94%
-  trust no one           █████████░  99%
-  python                 ████████░░  80%
-  existential dread      █████████░  91%
+  social engineering     ███████░░░  71%
+  network recon          ███████░░░  72%
+  staying invisible      █████████░  98%
+  trust no one           █████████░  98%
+  python                 ███████░░░  77%
+  existential dread      ██████████  100%
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-09 19:12 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-10 08:25 · auto-updated every 30 min</sub>
