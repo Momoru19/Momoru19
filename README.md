@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  network dark                         |
-  |   updated :  2026-12-13 00:44                     |
-  |   origin  :  behind seven proxies                 |
+  |   status  :  background process running           |
+  |   updated :  2026-12-13 13:59                     |
+  |   origin  :  subnet 255.255.255.0                 |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[00:44:51] INIT  process 2836 attached
-[00:44:51] SCAN  153.12.117.65 found
-[00:44:51] INFO  uptime 713h 42m
-[00:44:51] WARN  anomaly detected
-[00:44:51] EXEC  module shadow.py loaded
+[13:59:39] INIT  process 1457 attached
+[13:59:39] SCAN  79.38.97.188 found
+[13:59:39] EXEC  module shadow.py loaded
+[13:59:39] INFO  uptime 625h 44m
+[13:59:39] WARN  anomaly detected
 ```
 
 ---
 
 <div align="center">
 
-> "Give a man a bank and he can rob the world."
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ██████░░░░  66%
-  network recon          ████████░░  82%
+  social engineering     █████████░  91%
+  network recon          ███████░░░  77%
   staying invisible      █████████░  95%
-  trust no one           ████████░░  88%
-  python                 ███████░░░  77%
-  existential dread      █████████░  90%
+  trust no one           ████████░░  86%
+  python                 █████████░  91%
+  existential dread      █████████░  97%
 ```
 
 ---
@@ -56,7 +56,7 @@ operator:
   role      : unknown
   clearance : CLASSIFIED
   os        : does not matter, i own it
-  mood      : ▓▓▓░░░░░░░ suspicious
+  mood      : ▓▓▓▓▓▓▓▓▓▓ in the zone
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-13 00:44 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-13 13:59 · auto-updated every 30 min</sub>
