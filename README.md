@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  tracking enabled                     |
-  |   updated :  2026-12-18 14:31                     |
-  |   origin  :  coordinates: [REDACTED]              |
+  |   status  :  data harvesting                      |
+  |   updated :  2026-12-18 19:22                     |
+  |   origin  :  somewhere between packets            |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[14:31:08] EXEC  module shadow.py loaded
-[14:31:08] WARN  packet loss 0.3%
-[14:31:08] SCAN  218.108.94.20 found
-[14:31:08] INFO  uptime 243h 23m
-[14:31:08] INIT  process 1838 attached
+[19:22:29] INFO  uptime 156h 15m
+[19:22:29] EXEC  module nullify.c loaded
+[19:22:29] WARN  signal noise +12dB
+[19:22:29] INIT  process 6289 attached
+[19:22:29] SCAN  178.43.39.118 found
 ```
 
 ---
 
 <div align="center">
 
-> "Control is an illusion."
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ████████░░  86%
-  network recon          ███████░░░  77%
-  staying invisible      ████████░░  89%
-  trust no one           █████████░  99%
-  python                 █████████░  90%
-  existential dread      █████████░  97%
+  social engineering     █████████░  95%
+  network recon          █████████░  92%
+  staying invisible      █████████░  96%
+  trust no one           █████████░  90%
+  python                 ███████░░░  79%
+  existential dread      █████████░  93%
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-18 14:31 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-18 19:22 · auto-updated every 30 min</sub>
