@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  signal weak                          |
-  |   updated :  2026-12-19 07:14                     |
-  |   origin  :  node 127.0.0.1 loopback              |
+  |   status  :  observer active                      |
+  |   updated :  2026-12-19 13:26                     |
+  |   origin  :  behind seven proxies                 |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[07:14:54] INFO  uptime 599h 23m
-[07:14:54] INIT  process 6583 attached
-[07:14:54] WARN  unknown handshake
-[07:14:54] EXEC  module recon.sh loaded
-[07:14:54] SCAN  212.116.210.203 found
+[13:26:46] INFO  uptime 389h 28m
+[13:26:46] WARN  packet loss 0.3%
+[13:26:46] EXEC  module shadow.py loaded
+[13:26:46] INIT  process 7359 attached
+[13:26:46] SCAN  158.229.225.175 found
 ```
 
 ---
 
 <div align="center">
 
-> "Control is an illusion."
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ██████░░░░  68%
-  network recon          ████████░░  83%
-  staying invisible      █████████░  90%
+  social engineering     █████████░  94%
+  network recon          ███████░░░  79%
+  staying invisible      ████████░░  83%
   trust no one           █████████░  91%
-  python                 █████████░  94%
-  existential dread      █████████░  93%
+  python                 ███████░░░  77%
+  existential dread      ██████████  100%
 ```
 
 ---
@@ -56,7 +56,7 @@ operator:
   role      : unknown
   clearance : CLASSIFIED
   os        : does not matter, i own it
-  mood      : ▓▓▓░░░░░░░ suspicious
+  mood      : ▓▓▓▓▓░░░░░ paranoid
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-19 07:14 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-19 13:26 · auto-updated every 30 min</sub>
