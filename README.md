@@ -7,8 +7,8 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  background process running           |
-  |   updated :  2026-12-23 14:31                     |
+  |   status  :  data harvesting                      |
+  |   updated :  2026-12-23 20:19                     |
   |   origin  :  subnet 255.255.255.0                 |
   |                                                      |
   +------------------------------------------------------+
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[14:31:37] EXEC  module recon.sh loaded
-[14:31:37] SCAN  197.96.255.141 found
-[14:31:37] INFO  uptime 768h 18m
-[14:31:37] INIT  process 3746 attached
-[14:31:37] WARN  packet loss 0.3%
+[20:19:40] EXEC  module recon.sh loaded
+[20:19:40] WARN  anomaly detected
+[20:19:40] INFO  uptime 339h 18m
+[20:19:40] INIT  process 5281 attached
+[20:19:40] SCAN  200.61.62.218 found
 ```
 
 ---
 
 <div align="center">
 
-> "Control is an illusion."
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ████████░░  89%
-  network recon          █████████░  99%
-  staying invisible      █████████░  95%
-  trust no one           █████████░  92%
-  python                 ████████░░  80%
-  existential dread      █████████░  92%
+  social engineering     ██████░░░░  66%
+  network recon          ████████░░  88%
+  staying invisible      █████████░  94%
+  trust no one           ████████░░  87%
+  python                 ████████░░  88%
+  existential dread      █████████░  99%
 ```
 
 ---
@@ -56,7 +56,7 @@ operator:
   role      : unknown
   clearance : CLASSIFIED
   os        : does not matter, i own it
-  mood      : ▓▓▓▓▓▓▓▓▓▓ in the zone
+  mood      : ▓░░░░░░░░░ distracted
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-23 14:31 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-23 20:19 · auto-updated every 30 min</sub>
