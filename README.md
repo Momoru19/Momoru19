@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  observer active                      |
-  |   updated :  2026-12-24 14:32                     |
-  |   origin  :  node 127.0.0.1 loopback              |
+  |   status  :  unknown entity detected              |
+  |   updated :  2026-12-24 20:23                     |
+  |   origin  :  your blind spot                      |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[14:32:00] SCAN  207.13.65.243 found
-[14:32:00] EXEC  module recon.sh loaded
-[14:32:00] INFO  uptime 597h 33m
-[14:32:00] INIT  process 9257 attached
-[14:32:00] WARN  packet loss 0.3%
+[20:23:28] INFO  uptime 558h 51m
+[20:23:28] INIT  process 3521 attached
+[20:23:28] WARN  packet loss 0.3%
+[20:23:28] EXEC  module shadow.py loaded
+[20:23:28] SCAN  36.89.238.175 found
 ```
 
 ---
 
 <div align="center">
 
-> "Is any of it real?"
+> "Control is an illusion."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     █████████░  94%
-  network recon          ████████░░  84%
-  staying invisible      ████████░░  87%
-  trust no one           █████████░  95%
-  python                 █████████░  97%
-  existential dread      █████████░  96%
+  social engineering     ████████░░  88%
+  network recon          ███████░░░  72%
+  staying invisible      ████████░░  80%
+  trust no one           █████████░  91%
+  python                 █████████░  95%
+  existential dread      █████████░  90%
 ```
 
 ---
@@ -56,7 +56,7 @@ operator:
   role      : unknown
   clearance : CLASSIFIED
   os        : does not matter, i own it
-  mood      : ▓▓▓░░░░░░░ suspicious
+  mood      : ▓▓▓▓▓░░░░░ paranoid
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-24 14:32 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-24 20:23 · auto-updated every 30 min</sub>
