@@ -7,8 +7,8 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  evening crawl                        |
-  |   updated :  2026-12-25 23:43                     |
+  |   status  :  deep scan in progress                |
+  |   updated :  2026-12-26 03:55                     |
   |   origin  :  node 127.0.0.1 loopback              |
   |                                                      |
   +------------------------------------------------------+
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[23:43:36] INFO  uptime 483h 35m
-[23:43:36] EXEC  module trace.go loaded
-[23:43:36] WARN  unknown handshake
-[23:43:36] SCAN  84.202.93.19 found
-[23:43:36] INIT  process 3328 attached
+[03:55:08] SCAN  140.101.21.252 found
+[03:55:08] INFO  uptime 52h 29m
+[03:55:08] WARN  packet loss 0.3%
+[03:55:08] INIT  process 6008 attached
+[03:55:08] EXEC  module trace.go loaded
 ```
 
 ---
 
 <div align="center">
 
-> "Is any of it real?"
+> "People do not see what they choose not to see."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ██████░░░░  64%
-  network recon          █████████░  96%
-  staying invisible      ████████░░  85%
-  trust no one           ████████░░  85%
-  python                 ███████░░░  76%
-  existential dread      ██████████  100%
+  social engineering     ███████░░░  72%
+  network recon          █████████░  93%
+  staying invisible      █████████░  98%
+  trust no one           █████████░  97%
+  python                 █████████░  95%
+  existential dread      █████████░  91%
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-25 23:43 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-26 03:55 · auto-updated every 30 min</sub>
