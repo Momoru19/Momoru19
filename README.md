@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  morning recon                        |
-  |   updated :  2026-12-29 11:51                     |
-  |   origin  :  subnet 255.255.255.0                 |
+  |   status  :  data harvesting                      |
+  |   updated :  2026-12-29 19:25                     |
+  |   origin  :  your blind spot                      |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[11:51:40] EXEC  module recon.sh loaded
-[11:51:40] WARN  packet loss 0.3%
-[11:51:40] INFO  uptime 363h 27m
-[11:51:40] SCAN  32.86.94.95 found
-[11:51:40] INIT  process 6674 attached
+[19:25:46] INIT  process 4255 attached
+[19:25:46] EXEC  module shadow.py loaded
+[19:25:46] SCAN  22.39.62.99 found
+[19:25:46] INFO  uptime 186h 57m
+[19:25:46] WARN  unknown handshake
 ```
 
 ---
 
 <div align="center">
 
-> "I am not the good guy."
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ███████░░░  75%
-  network recon          ████████░░  81%
-  staying invisible      ████████░░  85%
-  trust no one           █████████░  90%
-  python                 ███████░░░  76%
-  existential dread      █████████░  91%
+  social engineering     ███████░░░  79%
+  network recon          ████████░░  84%
+  staying invisible      █████████░  91%
+  trust no one           █████████░  97%
+  python                 ███████░░░  75%
+  existential dread      █████████░  99%
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-29 11:51 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-29 19:25 · auto-updated every 30 min</sub>
