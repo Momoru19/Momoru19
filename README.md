@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  data harvesting                      |
-  |   updated :  2026-12-29 19:25                     |
-  |   origin  :  your blind spot                      |
+  |   status  :  network dark                         |
+  |   updated :  2026-12-30 00:53                     |
+  |   origin  :  somewhere between packets            |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[19:25:46] INIT  process 4255 attached
-[19:25:46] EXEC  module shadow.py loaded
-[19:25:46] SCAN  22.39.62.99 found
-[19:25:46] INFO  uptime 186h 57m
-[19:25:46] WARN  unknown handshake
+[00:53:06] INFO  uptime 173h 44m
+[00:53:06] INIT  process 2761 attached
+[00:53:06] EXEC  module recon.sh loaded
+[00:53:06] SCAN  78.156.146.109 found
+[00:53:06] WARN  signal noise +12dB
 ```
 
 ---
 
 <div align="center">
 
-> "Every hacker has a specific MO."
+> "Give a man a bank and he can rob the world."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ███████░░░  79%
-  network recon          ████████░░  84%
-  staying invisible      █████████░  91%
-  trust no one           █████████░  97%
-  python                 ███████░░░  75%
-  existential dread      █████████░  99%
+  social engineering     ████████░░  85%
+  network recon          █████████░  95%
+  staying invisible      ████████░░  82%
+  trust no one           █████████░  95%
+  python                 █████████░  92%
+  existential dread      █████████░  94%
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2026-12-29 19:25 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2026-12-30 00:53 · auto-updated every 30 min</sub>
