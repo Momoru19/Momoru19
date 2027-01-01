@@ -7,9 +7,9 @@
   |                                                      |
   |        M O M O R U 1 9   O B S E R V E R            |
   |                                                      |
-  |   status  :  ghost mode: ON                       |
-  |   updated :  2027-01-01 03:31                     |
-  |   origin  :  behind seven proxies                 |
+  |   status  :  signal weak                          |
+  |   updated :  2027-01-01 11:59                     |
+  |   origin  :  /dev/null                            |
   |                                                      |
   +------------------------------------------------------+
 ```
@@ -20,18 +20,18 @@
 
 ```
 $ tail -f /var/log/momoru.log
-[03:31:41] INIT  process 7852 attached
-[03:31:41] EXEC  module recon.sh loaded
-[03:31:41] WARN  unknown handshake
-[03:31:41] SCAN  72.1.183.162 found
-[03:31:41] INFO  uptime 769h 49m
+[11:59:20] INFO  uptime 159h 2m
+[11:59:20] INIT  process 7718 attached
+[11:59:20] SCAN  62.158.205.220 found
+[11:59:20] WARN  packet loss 0.3%
+[11:59:20] EXEC  module shadow.py loaded
 ```
 
 ---
 
 <div align="center">
 
-> "Give a man a bank and he can rob the world."
+> "Every hacker has a specific MO."
 
 </div>
 
@@ -40,12 +40,12 @@ $ tail -f /var/log/momoru.log
 ```
  SKILL MATRIX
  -----------------------------------------------
-  social engineering     ██████░░░░  60%
-  network recon          ███████░░░  72%
-  staying invisible      ████████░░  89%
+  social engineering     █████████░  95%
+  network recon          █████████░  91%
+  staying invisible      ████████░░  85%
   trust no one           █████████░  94%
-  python                 █████████░  93%
-  existential dread      █████████░  95%
+  python                 ████████░░  86%
+  existential dread      █████████░  98%
 ```
 
 ---
@@ -84,4 +84,4 @@ operator:
 
 </div>
 
-<sub align="right">last signal: 2027-01-01 03:31 · auto-updated every 30 min</sub>
+<sub align="right">last signal: 2027-01-01 11:59 · auto-updated every 30 min</sub>
